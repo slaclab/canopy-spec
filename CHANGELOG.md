@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `hoverLabelPlacement` also takes the outside placements `above`, `below`, `left-of` and `right-of`, which a viewer draws over the widget's neighbours. One conformance case uses `above` (35 in all).
+
 ## 0.2.0
 
 - Screen IR `schemaVersion` 1.1: 1.0 plus color roles. `schemaVersion` accepts `"1.0"` and `"1.1"`; the schema `$id` is `urn:canopy:screen-ir:1.1`. A writer stamps the lowest version a document needs.
