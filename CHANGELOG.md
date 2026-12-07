@@ -3,6 +3,7 @@
 ## Unreleased
 
 - `hoverLabelPlacement` also takes the outside placements `above`, `below`, `left-of` and `right-of`, which a viewer draws over the widget's neighbours. One conformance case uses `above` (35 in all).
+- `hoverLabelAlways` (boolean, default false) is typed on every widget: its `hoverLabel` shows on hover even in a viewer whose hover labels are switched off. Two conformance cases cover it (37 in all).
 
 ## 0.2.0
 
